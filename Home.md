@@ -1,5 +1,3 @@
-## AI Provider DeepL
-
 Translate text and HTML in Backdrop with DeepL. Choose the default style or request more formal or more informal wording for supported languages.
 
 ## Set up Backdrop
